@@ -2,89 +2,64 @@
 
 # Vinícius Santana
 
-**Desenvolvedor Full-Stack** · Criando experiências digitais com performance e design.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://codex-app-three.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ViniciusSantanaLive)
+Sou entusiasta de programação e gosto de fazer os meus projetos em Rust.<br>
+Prezo sempre pela otimização e pela fluidez, então escolho as ferramentas que me deixam chegar lá.
 
 </div>
 
----
-
-### Sobre mim
-
-Desenvolvedor apaixonado por construir produtos completos, do back-end robusto à interface polida.
-Foco em **aplicações web modernas**, **ferramentas de produtividade** e **experiências de usuário fluidas**.
-
----
-
-### Projetos em destaque
+<br>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### [Codéx — Plataforma Literária](https://codex-app-three.vercel.app/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dokja-dark.svg">
+  <img src="assets/dokja-light.svg" height="56" alt="Dokja">
+</picture>
 
-Um portal integrado para **leitores e escritores** — estante pessoal, comunidade social e estúdio de escrita profissional, com suporte offline.
+### [Dokja](https://dokja.app)
 
-`Next.js` `Supabase` `TipTap` `Tailwind CSS` `TypeScript`
+Seus agentes de código trabalhando como um time. Claude Code, Codex, Grok e outros agentes num app nativo, com navegador, terminal e workspace do time.
+
+**[dokja.app](https://dokja.app)** · [Baixar para Windows](https://github.com/ViniciusSantanaLive/dokja-releases/releases/latest/download/DokjaSetup.exe)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### [VAIP Trace — Painel de Prestação de Contas](https://vaip-trace.rogeriorossa.workers.dev/)
+<img src="assets/tickrate.png" height="56" alt="TickRate">
 
-Portal web moderno para **digitalizar e organizar** o fluxo de prestação de contas de instrutores. Substitui planilhas e e-mails por um painel com fluidez, controle e transparência.
+### [TickRate](https://tickrate.app)
 
-`Cloudflare Workers` `JavaScript` `Responsive Design`
+Voz, chat e transmissão de tela para jogar com os amigos, no fps do seu monitor, com a imagem nítida e quase nada de atraso.
+
+**[tickrate.app](https://tickrate.app)** · [Baixar para Windows](https://tickrate.app/#baixar) · [No navegador](https://tickrate.app/app/)
 
 </td>
 </tr>
 <tr>
-<td colspan="2">
+<td colspan="2" valign="top">
 
-#### [YokaiOS — Windows Toolbox](https://github.com/ViniciusSantanaLive/YokaiOS-Downloads)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/shin-mark-on-dark.svg">
+  <img src="assets/shin-mark-on-light.svg" height="40" alt="Shin">
+</picture>
 
-Toolbox de **alta performance e ultra-portátil** para otimizar Windows para jogos e produtividade. Interface premium, sem dependências externas, com ISOs customizadas — setup simplificado, sem conta Microsoft obrigatória, sem Defender atrapalhando.
+### Shin <sub>em construção</sub>
 
-`Windows` `Batch` `System Optimization` `Custom ISO`
+O meu próprio framework de interface em Rust: reatividade granular, nativo por padrão e só o trabalho que a tela precisa.
 
 </td>
 </tr>
 </table>
 
----
-
-### Tech Stack
+<br>
 
 <div align="center">
 
+![Rust](https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=000)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-</div>
-
----
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ViniciusSantanaLive&theme=transparent&hide_border=true&date_format=j%20M%5B%20Y%5D&ring=333333&fire=333333&currStreakLabel=555555&sideLabels=555555&currStreakNum=333333&sideNums=333333&dates=888888" alt="GitHub Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ViniciusSantanaLive&bg_color=00000000&color=555555&line=333333&point=333333&area=true&area_color=cccccc&hide_border=true" alt="Activity Graph" />
-
-</div>
-
----
-
-<div align="center">
-<sub>Construído com dedicação por <strong>Vinícius Santana</strong></sub>
 </div>
