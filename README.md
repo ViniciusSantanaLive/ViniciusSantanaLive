@@ -2,8 +2,8 @@
 
 # Vinícius Santana
 
-Sou entusiasta de programação e gosto de fazer os meus projetos em Rust.<br>
-Prezo sempre pela otimização e pela fluidez, então escolho as ferramentas que me deixam chegar lá.
+Sou entusiasta de programação e gosto de fazer os meus projetos principalmente em Rust.<br>
+Prezo sempre pela otimização e pela fluidez, então estou sempre buscando ferramentas que permitem esse resultado.
 
 </div>
 
